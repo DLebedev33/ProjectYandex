@@ -5,7 +5,7 @@ import model.constants.Discount;
 
 public class Apple extends Food implements Discountable {
     String colour;
-
+// конструктор
     public Apple(int amount, double price, String colour) {
         super(amount, price);
         this.colour = colour;
